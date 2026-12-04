@@ -1,4 +1,4 @@
-##Planora is a full-stack student productivity and study-planning platform built with Django. It brings academic tasks, deadlines, daily schedules, habits, study resources, and AI-assisted exam planning into one workspace.
+Planora is a full-stack student productivity and study-planning platform built with Django. It brings academic tasks, deadlines, daily schedules, habits, study resources, and AI-assisted exam planning into one workspace.
 
 **Live application:** [https://planora-wh9j.onrender.com](https://planora-wh9j.onrender.com/)
 
